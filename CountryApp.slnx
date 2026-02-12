@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CountryApp/CountryApp.csproj" />
+  <Project Path="CountryFormApp/CountryFormApp.csproj" Id="44e62654-6a47-48e9-bdaa-7306e7aa43bc" />
+</Solution>
